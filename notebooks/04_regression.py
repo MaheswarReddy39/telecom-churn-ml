@@ -116,3 +116,15 @@ with open("reports/regression_results.txt", "w") as f:
         f.write(f"{model}: {score}\n")
 
 print("Regression results saved")
+
+import matplotlib.pyplot as plt
+
+plt.figure(figsize=(6,4))
+plt.scatter(y_test, y_pred)
+
+plt.xlabel("Actual")
+plt.ylabel("Predicted")
+plt.title("Actual vs Predicted")
+
+plt.savefig("reports/figures/actual_vs_predicted.png")
+plt.show()
