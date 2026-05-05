@@ -1,4 +1,7 @@
 venv/
 _pycache_/
 *.pyc
+*.pkl
+git rm --cached models/best_classifier.pkl
+git rm --cached models/best_regressor.pkl
 .py_checkpoints/
